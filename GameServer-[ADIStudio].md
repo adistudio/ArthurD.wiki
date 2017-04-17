@@ -7,7 +7,7 @@ ANTICHEAT SYSTEM
 Protection in System (Include)
 AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP, Protect your Remote Desktop (RDP), MSSQL, Anti-Exploit, Protect Windows FTP
 
-![L2ServerManager ADIStudio](https://y41i.imgup.net/SSSS8fef.jpg)
+![L2ServerManager ADIStudio](http://oi64.tinypic.com/2v36aee.jpg)
 
 
 , Hidden and encrypted files
