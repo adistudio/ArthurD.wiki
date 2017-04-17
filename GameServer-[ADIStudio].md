@@ -4,10 +4,10 @@ Free updates, Geodata, Pathnode, Free Support, Installation & Free Setup, IP Hid
 ANTICHEAT SYSTEM
 1. * ****CastGuard, LameGuard, nProtect, Protection HWID
 
-* Protection in System (Include)
+Protection in System (Include)
 AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP, Protect your Remote Desktop (RDP), MSSQL, Anti-Exploit, Protect Windows FTP
 
-![L2ServerManager ADIStudio](https://ibb.co/cnCofk)
+![L2ServerManager ADIStudio](https://y41i.imgup.net/SSSS8fef.jpg)
 
 
 , Hidden and encrypted files
