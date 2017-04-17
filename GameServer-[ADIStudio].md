@@ -1,10 +1,10 @@
-➡ Total Protection
-➡ Free updates
-➡ Geodata
-➡ Pathnode
-➡ Free Support
-➡ Installation & Free Setup
-➡ IP Hider
+Total Protection
+, Free updates
+, Geodata
+, Pathnode
+, Free Support
+, Installation & Free Setup
+, IP Hider
 ➡ Automatic Donation Panel
 ➡ Pacther with support for (Windows, Linux & Mac)
 ➡ 24/7 Server Support
