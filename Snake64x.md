@@ -31,7 +31,45 @@ AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP, Protect your Remote Desktop (R
 
 
 * ## MAIN MODS
-Hidden and encrypted files, Updates Free, Geodata, Pathnode, Free support, IP Hidden, Auto Donation Panel, Remote Class Master, PvP and PK Color, PrivateStoreZone, Offline Shop & Craft, Npc Attackable, Npc Polymorph, Block Player Flag use Gatekeeper, Siege Winer, Premium system
+Hidden and encrypted files
+Updates Free
+Geodata
+Pathnode 
+Free support
+IP Hidden
+Auto Donation Panel
+Remote Class Master
+PvP and PK Color
+PrivateStoreZone
+Offline Shop & Craft
+Npc Attackable
+Npc Polymorph
+Block Player Flag use Gatekeeper
+Siege Winer
+Premium system
+Offline
+Clan Full
+Barakiel Nobless
+Barakiel Nobless Party
+Mention
+Wyvern protection's
+Restart System
+Npc Augment Item
+Remove All Subclass items
+Show Npc Crest
+Buffer System
+PvPs to Build a Store
+Mod Fast Augment Npc
+Mod Siege Register Npc
+Mod NPC Boss Info
+Core Npc Buffer
+Flag Zone
+Announce PvP - Pk 
+Rec Item
+Custom Spawn Class
+Classes Balance
+Pvp Mount shop
+Address when boss dies
 
 * ## EVENTS
 Seven Signs 100%, Olympiad 100%, CaptureTeamFlag 100%, DeathMatch 100%, TeamVsTeam 100%, LastHero 100%, 
