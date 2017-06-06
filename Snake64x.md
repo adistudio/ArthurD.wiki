@@ -30,7 +30,7 @@ AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP, Protect your Remote Desktop (R
 ![L2ServerManager ADIStudio](http://oi64.tinypic.com/2v36aee.jpg)
 
 
-* ## MAIN MODS
+* ## **MAIN MODS**
 * Hidden and encrypted files
 * Updates Free
 * Geodata
@@ -75,12 +75,30 @@ AntiDDoS, Anti_Syn_FLood_TCP, Anti_Syn_FLood_UDP, Protect your Remote Desktop (R
 * Clan Announce
 * Personal Menu
 
-* ## EVENTS
-Seven Signs 100%, Olympiad 100%, CaptureTeamFlag 100%, DeathMatch 100%, TeamVsTeam 100%, LastHero 100%, 
+* ## **EVENTS**
+* Seven Signs 100%
+* Olympiad 100% 
+* CaptureTeamFlag 100%
+* DeathMatch 100%
+* TeamVsTeam 100% 
+* LastHero 100% 
 
-*  ## GRAND BOSS
-Queen Ant 100%, Core 100%, Zaken 100%, Orfen 100%, Sailren 100%, Antharas 100%, Valakas 100%, Baium 100%, Van Halter 100%, Frintezza 100%
+*  ## **GRAND BOSS**
+* Queen Ant 100%
+* Core 100%
+* Zaken 100%
+* Orfen 100%
+* Sailren 100%
+* Antharas 100%
+* Valakas 100%
+* Baium 100%
+* Van Halter 100%
+* Frintezza 100%
 
-*  ## ADIGUARD - PROTECTION - FREE IN REVIEW PURCHASE!
-Package cutting protection, Network Traffic Encryption, Emulated keypads, Hostname login server, Customer enhancements in the game.
+*  ## **ADIGUARD - PROTECTION - FREE IN REVIEW PURCHASE!**
+* Package cutting protection
+* Network Traffic Encryption
+* Emulated keypads
+* Hostname login server
+* Customer enhancements in the game.
 
